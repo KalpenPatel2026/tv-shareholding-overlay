@@ -1,22 +1,22 @@
 # TV Shareholding Overlay — Live Status
 
-_Auto-updated hourly. Last refresh: 2026-12-31T10:20Z_
+_Auto-updated hourly. Last refresh: 2026-12-31T18:29Z_
 
 ## Coverage
 
 | Metric | Value |
 |---|---|
 | Stocks scraped | **3721 / 5852** (63.6%) |
-| Data as of | 2026-12-31T02:20:05Z |
-| data.json age | 8.0 hours |
-| Last data commit | `953ee78 2026-12-31 02:20:10 +0000 data: final 2026-12-31T02:20Z` |
+| Data as of | 2026-12-31T17:42:05Z |
+| data.json age | 0.8 hours |
+| Last data commit | `911d3b7 2026-12-31 17:42:10 +0000 data: final 2026-12-31T17:42Z` |
 
 ## Workflow runs
 
 | Workflow | Status | Last run |
 |---|---|---|
-| Daily scrape | completed / success | 2026-12-31T02:19:47Z |
-| Monthly canary | completed / success | 2026-12-30T12:06:52Z |
+| Daily scrape | completed / success | 2026-12-31T17:41:50Z |
+| Monthly canary | completed / success | 2026-12-31T12:36:29Z |
 
 ## Quick links
 
